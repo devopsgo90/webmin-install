@@ -1,0 +1,11 @@
+# Local/runtime files that should not be committed.
+logs/
+*.log
+*.bak.*
+.env
+*.env
+password*
+*.tmp
+
+# Editor/OS noise
+.DS_Store
